@@ -1,0 +1,10 @@
+*.gguf
+*.bin
+*.onnx
+*.safetensors
+*.wav
+*.f32
+*.log
+__pycache__/
+*.pyc
+.DS_Store
